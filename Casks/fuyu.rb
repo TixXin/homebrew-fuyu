@@ -1,12 +1,12 @@
 cask "fuyu" do
-  version "0.4.4"
-  sha256 "574a0ffc8f196af929479842bb08872950ac49a459e1af29f3015be3d18e3122"
+  version "0.4.5"
+  sha256 "c557d9853a7b83040407ce1cb2682bb6a726fc074cfd394c0ce811af064a9843"
 
   url "https://github.com/TixXin/fuyu/releases/download/v#{version}/Fuyu_#{version}_aarch64.dmg",
       verified: "github.com/TixXin/fuyu/"
   name "Fuyu"
   desc "Floating desktop island for tasks, clipboard, messages, music and AI agents"
-  homepage "https://fuyu.ing/"
+  homepage "https://fuyu.tix.xin/"
 
   livecheck do
     url :url
